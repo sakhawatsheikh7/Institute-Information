@@ -1,0 +1,62 @@
+<h1> Teacher Information </h1>
+
+{% for i in datapack %}
+
+{{i.name}} <br>
+{{i.address}} <br>
+{{i.email}} <br>
+{{i.designation}} <br>
+
+{% endfor %}
+
+
+<h2> Student Information </h2>
+
+{% for i in datapack1 %}
+
+{{i.name}} <br>
+{{i.roll_no}} <br>
+{{i.dept}}
+    
+{% endfor %}
+
+
+<h1> Filter Teacher Information </h1>
+
+{% for i in fltTeacher %}
+
+{{i.name}} <br>
+{{i.address}} <br>
+{{i.email}} <br>
+{{i.designation}} <br>
+
+{% endfor %}
+
+
+<h2> Filter Student Information </h2>
+
+{% for i in fltStudent %}
+
+{{i.name}} <br>
+{{i.roll_no}} <br>
+{{i.dept}}
+    
+{% endfor %}
+    
+
+<h1> Get Teacher Information </h1>
+
+{{getTeacher.name}} <br>
+{{getTeacher.address}} <br>
+{{getTeacher.email}} <br>
+{{getTeacher.designation}} <br>
+
+
+<h2> Get Student Information </h2>
+
+
+
+{{getStudent.name}} <br>
+{{getStudent.roll_no}} <br>
+{{getStudent.dept}}
+    
